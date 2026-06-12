@@ -1,0 +1,4 @@
+I love Python
+Java is fine
+Python rocks
+No language here

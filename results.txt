@@ -1,0 +1,2 @@
+Input: Meera, 88Meera,88
+Input: Aryan, 90Aryan,90Aryan,90
